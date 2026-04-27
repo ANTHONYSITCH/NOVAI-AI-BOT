@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NovaShop - Boutique IA nouvelle generation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="scroll-progress" class="scroll-progress"></div>
+    <div class="bg-blur bg-blur-1"></div>
+    <div class="bg-blur bg-blur-2"></div>
+    <div class="noise-overlay"></div>
+
+    <header class="navbar glass reveal">
+      <h1>NovaShop<span>AI Commerce</span></h1>
+      <nav>
+        <a href="#products">Produits</a>
+        <a href="#stats">Performances</a>
+        <a href="#faq">FAQ</a>
+        <label class="theme-switch" for="theme-select">
+          Theme
+          <select id="theme-select">
+            <option value="aurora">Aurora</option>
+            <option value="crystal">Crystal</option>
+            <option value="sunset">Sunset</option>
+          </select>
+        </label>
+        <button id="wishlist-btn" class="ghost-btn mini-pill">Favoris (0)</button>
+        <button id="cart-btn" class="cta">Panier (0)</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="trust-strip reveal glass">
+        <span>Paiement 3D Secure</span>
+        <span>Retours 14 jours</span>
+        <span>Support Nova AI 24/7</span>
+        <span>Livraison express</span>
+      </section>
+
+      <section class="hero reveal parallax-layer" data-depth="14">
+        <div class="hero-content">
+          <p class="badge">Nova AI Shopping Core</p>
+          <h2>Une boutique intelligente qui vend mieux.</h2>
+          <p>
+            Catalogue premium, recommandations assistees par IA, parcours
+            client fluide et chatbot expert pour booster la conversion.
+          </p>
+          <div class="hero-actions">
+            <button class="cta">Explorer la collection</button>
+            <button id="open-chat-hero" class="ghost-btn">Parler a Nova AI</button>
+          </div>
+        </div>
+        <div class="hero-card floating glass">
+          <h3>Performance live</h3>
+          <p>
+            +38% de conversion avec recommandations contextualisees et upsell
+            intelligent.
+          </p>
+          <div class="kpi-grid">
+            <div><strong>2 min</strong><span>Panier moyen</span></div>
+            <div><strong>24/7</strong><span>Support IA</span></div>
+            <div><strong>4.9/5</strong><span>Satisfaction</span></div>
+            <div><strong>180 ms</strong><span>Reponse bot</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="stats" class="stats reveal parallax-layer" data-depth="9">
+        <article class="stat glass">
+          <h3>12k+</h3>
+          <p>Clients actifs mensuels</p>
+        </article>
+        <article class="stat glass">
+          <h3>98%</h3>
+          <p>Paiements valides sans incident</p>
+        </article>
+        <article class="stat glass">
+          <h3>-42%</h3>
+          <p>Tickets SAV grace a Nova AI</p>
+        </article>
+      </section>
+
+      <section class="filters reveal">
+        <div class="filters-left">
+          <h2 id="products" class="section-title">Produits tendance</h2>
+          <p>Filtre rapide pour simuler un vrai e-commerce.</p>
+        </div>
+        <div class="filter-actions">
+          <button class="filter-btn active" data-filter="all">Tous</button>
+          <button class="filter-btn" data-filter="audio">Audio</button>
+          <button class="filter-btn" data-filter="wearable">Wearables</button>
+          <button class="filter-btn" data-filter="gaming">Gaming</button>
+        </div>
+      </section>
+
+      <section class="catalog-tools reveal">
+        <div class="tool-input">
+          <input
+            id="product-search"
+            type="text"
+            placeholder="Rechercher un produit... (raccourci: /)"
+          />
+        </div>
+        <div class="tool-selects">
+          <select id="sort-products">
+            <option value="recommended">Tri: recommande Nova</option>
+            <option value="relevance">Tri: pertinence recherche</option>
+            <option value="price-asc">Prix croissant</option>
+            <option value="price-desc">Prix decroissant</option>
+            <option value="rating">Meilleure note</option>
+            <option value="name-asc">Nom A -> Z</option>
+          </select>
+        </div>
+      </section>
+      <p id="catalog-summary" class="catalog-summary"></p>
+
+      <section class="products">
+        <div id="product-grid" class="product-grid"></div>
+      </section>
+
+      <section class="smart-picks reveal parallax-layer" data-depth="8">
+        <div class="smart-head">
+          <h2 class="section-title">Suggestions intelligentes Nova</h2>
+          <button id="refresh-picks" class="ghost-btn">Rafraichir</button>
+        </div>
+        <div id="smart-picks-grid" class="smart-picks-grid"></div>
+      </section>
+
+      <section class="reviews reveal parallax-layer" data-depth="7">
+        <h2 class="section-title">Ce que disent nos clients</h2>
+        <div class="review-grid">
+          <article class="review-card glass">
+            <p>
+              "Le bot Nova AI comprend vraiment mes besoins. J'ai trouve mon
+              setup complet en 2 minutes."
+            </p>
+            <strong>- Yasmine, entrepreneure</strong>
+          </article>
+          <article class="review-card glass">
+            <p>
+              "On dirait un vrai conseiller de vente. Recommandations ultra
+              precises et pas de perte de temps."
+            </p>
+            <strong>- Karim, developpeur</strong>
+          </article>
+          <article class="review-card glass">
+            <p>
+              "Design moderne, navigation fluide et livraison rapide. Le site
+              donne confiance."
+            </p>
+            <strong>- Mounia, directrice marketing</strong>
+          </article>
+        </div>
+      </section>
+
+      <section id="faq" class="faq reveal glass parallax-layer" data-depth="6">
+        <h2>FAQ intelligente</h2>
+        <details>
+          <summary>Comment Nova AI choisit un produit ?</summary>
+          <p>
+            Le bot analyse ton budget, ton usage et tes priorites pour proposer
+            un top 3 motive.
+          </p>
+        </details>
+        <details>
+          <summary>Ma cle GPT est limitee, que faire ?</summary>
+          <p>
+            Active le mode economie dans Nova AI: il repond localement aux
+            questions frequentes et appelle GPT seulement si necessaire.
+          </p>
+        </details>
+        <details>
+          <summary>Puis-je simuler un checkout ?</summary>
+          <p>
+            Oui, le panier est interactif et persisté dans le navigateur pour
+            une experience realiste.
+          </p>
+        </details>
+      </section>
+    </main>
+
+    <button id="chat-toggle" class="chat-toggle">Nova AI</button>
+    <button id="back-to-top" class="back-to-top hidden">Haut</button>
+
+    <aside id="cart-drawer" class="cart-drawer glass hidden">
+      <div class="drawer-header">
+        <h3>Panier assiste</h3>
+        <button id="cart-close">x</button>
+      </div>
+      <div id="cart-items" class="cart-items">
+        <p class="muted-text">Ton panier est vide pour le moment.</p>
+      </div>
+      <div class="cart-summary">
+        <div>
+          <span>Sous-total</span>
+          <strong id="subtotal">0 EUR</strong>
+        </div>
+        <div>
+          <span>Livraison</span>
+          <strong id="shipping">0 EUR</strong>
+        </div>
+        <div class="total-line">
+          <span>Total</span>
+          <strong id="total">0 EUR</strong>
+        </div>
+        <button id="assist-order" class="ghost-btn">Assister ma commande</button>
+      </div>
+      <form id="checkout-form" class="checkout-form">
+        <h4>Checkout rapide</h4>
+        <input id="customer-name" type="text" placeholder="Nom complet" required />
+        <input id="customer-email" type="email" placeholder="Email" required />
+        <input id="customer-address" type="text" placeholder="Adresse" required />
+        <div class="checkout-row">
+          <input id="customer-city" type="text" placeholder="Ville" required />
+          <select id="delivery-speed">
+            <option value="standard">Livraison standard</option>
+            <option value="express">Livraison express</option>
+          </select>
+        </div>
+        <select id="payment-method">
+          <option value="card">Carte bancaire</option>
+          <option value="mobile">Mobile money</option>
+          <option value="paypal">PayPal</option>
+        </select>
+        <button type="submit" class="cta">Confirmer la commande</button>
+      </form>
+    </aside>
+
+    <aside id="chat-widget" class="chat-widget glass hidden">
+      <div class="chat-header">
+        <div>
+          <h3>Nova AI</h3>
+          <small id="chat-status">Assistant conversationnel humanoide</small>
+        </div>
+        <button id="chat-close">x</button>
+      </div>
+
+      <div class="chat-tools">
+        <button class="chip" data-quick="Trouve-moi un produit a moins de 100 EUR">
+          Budget -100 EUR
+        </button>
+        <button class="chip" data-quick="Je veux un setup gaming complet">
+          Setup gaming
+        </button>
+        <button class="chip" data-quick="Je veux une commande assistee de A a Z">
+          Commande assistee
+        </button>
+        <label class="eco-switch" for="ai-mode">
+          Mode IA:
+          <select id="ai-mode">
+            <option value="simulate" selected>Nova Simule+</option>
+            <option value="gpt">Nova Turbo GPT</option>
+          </select>
+        </label>
+        <button id="voice-toggle" class="chip voice-chip" type="button">
+          Activer micro
+        </button>
+        <label class="eco-switch" for="voice-output">
+          Voix
+          <input id="voice-output" type="checkbox" checked />
+        </label>
+      </div>
+
+      <div id="chat-messages" class="chat-messages">
+        <div class="msg bot">
+          Salut, je suis Nova AI. Je peux recommander, comparer et optimiser
+          ton panier en limitant l'usage GPT.
+        </div>
+      </div>
+      <form id="chat-form" class="chat-form">
+        <input
+          id="chat-input"
+          type="text"
+          placeholder="Ex: compare moi Nova Watch et Vision Air"
+          autocomplete="off"
+        />
+        <button type="submit">Envoyer</button>
+      </form>
+    </aside>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
