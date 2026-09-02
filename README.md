@@ -132,4 +132,4 @@ http://localhost:3000
 
 ---
 
-Ce README décrit précisément le fonctionnement du chatbot Nova, son assistance vocale et le comportement du backend. N'hésite pas à ajouter une section `Personnalisation` si tu veux décrire d'autres scénarios métier spécifiques.
+
